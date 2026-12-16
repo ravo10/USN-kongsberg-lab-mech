@@ -1,6 +1,6 @@
 # Matsuzawa MXT50 Vickers Hardness Tester – Student Guide
 
-TSM2370 Materialteknikk · USN Kongsberg · Updated 10 Nov 2026
+TSM2370 Materialteknikk · USN Kongsberg · Updated 16 Dec 2026
 
 > **Norsk versjon:** [README.no.md](README.no.md) · **PDF:** [guide-en.pdf](guide-en.pdf) · **Word:** [guide-en.docx](guide-en.docx) · **Quick card (A4):** [English](quick-card-en.pdf), [Norsk](quick-card-no.pdf)
 
@@ -17,7 +17,7 @@ You will measure Vickers hardness at HV1 (1 kgf). First you check the machine on
 - **Never let the diamond or the objective touch the sample.** The diamond tip is small, brittle and expensive. Before you turn the turret, check that nothing on the stage is taller than your sample surface.
 - **Never press START while the turret is on an objective.** START only when the diamond is clicked into position over the sample.
 - **Never turn the turret while the LOADING lamp is lit.** Wait until the lamp is off and the indenter has lifted.
-- **Raise the stage very slowly when you bring the diamond close.** Watch from the side: the tip must almost touch, but never touch, the sample before START.
+- **Focus sharply with the green objective, then do not touch the handwheel until the indent is measured.** Turn the turret to the diamond and press START: the machine brings the diamond down to the surface by itself. **Do not raise the stage towards the diamond**: that gave far too low HV values (tested December 2026).
 - **Do not touch the diamond or the lens glass** with fingers or cloth.
 - **Do not turn the load dial** while a test is running.
 
@@ -88,13 +88,13 @@ The **shutter pin** sits inside the round opening on the right side of the head.
 
 | Position | Use it for |
 | --- | --- |
-| Orange-ring objective | Finding a spot and focusing (wide view). Do not measure with it: the readout then shows only about 1/4 of the real length. |
-| Green-ring objective | Measuring the indent (higher magnification). The digital readout is set up for this objective. Refocus slightly after switching. |
+| Orange-ring objective | Finding a spot and a rough focus (wide view). Do not measure with it: the readout then shows only about 1/4 of the real length. |
+| Green-ring objective | Focusing **very sharply** just before the indent, and measuring the indent afterwards (higher magnification). The digital readout is set up for this objective. |
 | Diamond indenter | Making the indent. Only press START in this position. |
 
 ![Figure 3: the three turret positions](images/03-turret.jpg)
 
-*Figure 3. The three turret positions: find and focus with orange, indent with the diamond, measure with green. Turn the turret by hand until it clicks.*
+*Figure 3. The three turret positions: find a spot with orange, focus sharply with green, indent with the diamond, then measure with green. Turn the turret by hand until it clicks.*
 
 **Control panel (Figure 4)**
 
@@ -142,6 +142,7 @@ Make 3 indents on the HMV700 block. If their mean is within ±5 % of 700 HV (665
 2. Turn the turret to the **orange-ring objective** until it clicks.
 3. Look through the eyepiece. Slowly raise the stage with the **elevating handwheel (9)** until the surface is sharp. Raise it slowly: the objective must never touch the block.
 4. Use the **X and Y micrometers (7, 8)** to find a clean spot at least 0.5 mm from the edge and from old indents.
+5. Turn the turret to the **green-ring objective** and focus **very sharply** on the surface with the handwheel. This sets the height for the indent. **From now on, do not touch the handwheel** until the indent is measured.
 
 The block already has many old indents. Find a clean area between them before you indent.
 
@@ -151,29 +152,25 @@ The block already has many old indents. Find a clean area between them before yo
 
 **C. Make the indent**
 
-1. Turn the turret to the **diamond indenter** until it clicks.
-2. **Bring the tip close.** Watch from the side at eye level. Raise the stage **very slowly** with the handwheel until the tip **almost touches** the surface: the tip and its reflection in the polished surface nearly meet (Figure 7). It must **not** touch.
-3. Press **START**. The **LOADING** lamp lights. Do not touch the machine or table.
-4. Wait until the LOADING lamp goes off (about 25 s with 15 s dwell).
-5. **Lower the stage** a few turns with the handwheel. The objectives reach lower than the diamond tip, so they would hit the sample if you turned the turret without lowering.
-6. Turn the turret to the **green-ring objective** (measuring objective). Raise the stage slowly again until the indent is sharp.
+1. Turn the turret to the **diamond indenter** until it clicks. Do not touch the handwheel or the stage.
+2. Press **START**. The **LOADING** lamp lights. The diamond comes down by itself, holds the load for the dwell time (15 s, ISO 6507-1) and lifts again. Do not touch the machine or table.
+3. Wait until the LOADING lamp goes off (about 25 s with 15 s dwell).
+4. Turn the turret back to the **green-ring objective** **without touching anything else**. The indent is then in focus.
 
-![Figure 7: diamond tip almost touching the surface](images/07-diamond-almost-touching.jpg)
-
-*Figure 7. The diamond brought close before START: the tip and its reflection nearly meet, with a tiny gap between them.*
+**Why not raise the stage towards the diamond?** Earlier versions of this guide said to raise the stage until the diamond almost touched the surface before START. Tested in December 2026, that gave HV values that were far too low. The machine makes a correct indent when the surface is at the height where the green objective is in focus, so focus with green and leave the handwheel alone.
 
 **D. Measure the indent**
 
-1. Look through the eyepiece. You see a dark square (a diamond shape). Refocus slightly with the handwheel if the corners are not sharp. Always measure with the green-ring objective.
+1. Look through the eyepiece. You see a dark square (a diamond shape), in focus. Do not touch the handwheel. Always measure with the green-ring objective.
 2. **Diagonal 1:** Use the **left knob (2)** to put one line on the left corner of the square. Use the **right knob (3)** to move the other line to the right corner. The lines should just touch the tips of the corners.
 3. Press **READ**. The length appears under **d1**.
 4. **Diagonal 2:** Turn the eyepiece measuring head 90° so the lines are horizontal. Frame the top and bottom corners the same way.
 5. Press **READ** again. The length appears under **d2**, and the hardness appears under **DATA**.
 6. Write d1, d2 and HV in the results table.
 
-![Figure 8: measuring d1 and d2 with the green objective](images/08-measuring-d1-d2.jpg)
+![Figure 7: measuring d1 and d2 with the green objective](images/07-measuring-d1-d2.jpg)
 
-*Figure 8. Measuring an indent on the HMV700 block with the green objective. Left: d1, the lines on the left and right corners. Right: d2, the eyepiece turned 90° and the lines on the top and bottom corners. Result: d1 = 51.5 µm, d2 = 50.7 µm, 710 HV1.*
+*Figure 7. Measuring an indent on the HMV700 block with the green objective. Left: d1, the lines on the left and right corners. Right: d2, the eyepiece turned 90° and the lines on the top and bottom corners. Result: d1 = 51.5 µm, d2 = 50.7 µm, 710 HV1.*
 
 **E. Accept or reject**
 
@@ -188,21 +185,21 @@ For an HMV700 block at HV1, each diagonal should be about **51 µm**. If you rea
 
 The routine is the same as on the block: focus, indent, measure. Make **at least 3 indents per sample** and report the mean.
 
-![Figure 9: sample in the V-block holder under the orange-ring objective](images/09-sample-in-v-block.jpg)
+![Figure 8: sample in the V-block holder under the orange-ring objective](images/08-sample-in-v-block.jpg)
 
-*Figure 9. A Sølvstål 2210 sample in the V-block holder (6), polished face up, under the orange-ring objective. This is how it should look before you focus.*
+*Figure 8. A Sølvstål 2210 sample in the V-block holder (6), polished face up, under the orange-ring objective. This is how it should look before you focus.*
 
 1. Lower the stage and take the reference block out. Put it back in its box.
-2. Clean the sample surface with ethanol and tissue. Put one or two **support blocks** in the V-block holder (6) and place the sample on top, polished face up and level (Figure 9).
+2. Clean the sample surface with ethanol and tissue. Put one or two **support blocks** in the V-block holder (6) and place the sample on top, polished face up and level (Figure 8).
 3. Check the **HV** lamp, **1 Kgf** on the load dial and the dwell time. These must be the same as for the block check.
 4. Turn the turret to the **orange-ring objective**. Raise the stage slowly until the surface is sharp.
 5. Choose a spot with the **X and Y micrometers**, at least 0.5 mm from the edge.
-6. Turn the turret to the **diamond** (click). Raise the stage **very slowly** until the tip **almost touches** the surface (Figure 7).
-7. Press **START**. Wait for the **LOADING** lamp to go off.
-8. **Lower the stage** a few turns. Turn the turret to the **green-ring objective** and refocus.
+6. Turn the turret to the **green-ring objective** and focus **very sharply** with the handwheel. From now on, **do not touch the handwheel**.
+7. Turn the turret to the **diamond** (click). Press **START**. Wait for the **LOADING** lamp to go off (15 s dwell).
+8. Turn the turret back to the **green-ring objective**, without touching anything else.
 9. Measure **d1**, press **READ**. Turn the measuring head 90°, measure **d2**, press **READ**. Read the HV value under **DATA**.
 10. Write d1, d2 and HV in the results table.
-11. Move the stage **one full turn (0.5 mm)** on the X micrometer for the next indent. Repeat steps 4–10.
+11. Move the stage **one full turn (0.5 mm)** on the X micrometer for the next indent. Repeat steps 6–10: focus sharply with green again before every indent.
 
 **What a good indent looks like:** a sharp, dark square with straight edges and pointed corners. If the two diagonals differ by more than 5 %, the sample is probably not level. Re-seat it and make a new indent.
 
@@ -237,8 +234,9 @@ Report results as, for example, **450 HV1** (mean of 3 indents, with the standar
 | Cannot focus | Stage too low or too high | Lower the stage fully, then raise slowly while looking through the eyepiece |
 | Indent corners blurry | Surface scratched or rough | Polish the sample again (1 µm or finer) |
 | d1 and d2 differ a lot | Sample not level | Re-seat the sample flat in the holder |
-| No indent visible | Diamond not brought close enough, turret not clicked, or wrong spot | Check the turret click, search around the spot with X/Y |
+| No indent visible | Turret not clicked, or wrong spot | Check the turret click, search around the spot with X/Y |
 | HV far off on the block | Measured with the orange objective, wrong load, lines not zeroed, or HK selected | Measure with green, check 1 Kgf and the HV lamp, re-zero the lines |
+| HV far too low | The stage was moved between focusing and START, for example raised towards the diamond | Focus sharply with green, turn to the diamond and press START without touching the handwheel, then turn back to green and measure |
 | d1 is not 0 after zeroing | SET 2SEC released too early | Close the lines again and hold SET 2SEC a full 2 seconds |
 
 **Shutdown**

@@ -1,6 +1,6 @@
 # Matsuzawa MXT50 Vickers hardhetsmåler – Studentveiledning
 
-TSM2370 Materialteknikk · USN Kongsberg · Oppdatert 10. nov. 2026
+TSM2370 Materialteknikk · USN Kongsberg · Oppdatert 16. des. 2026
 
 > **English version:** [README.md](README.md) · **PDF:** [guide-no.pdf](guide-no.pdf) · **Word:** [guide-no.docx](guide-no.docx) · **Hurtigkort (A4):** [norsk](quick-card-no.pdf), [engelsk](quick-card-en.pdf)
 
@@ -17,7 +17,7 @@ Du skal måle Vickers-hardhet ved HV1 (1 kgf). Først kontrollerer du maskinen p
 - **La aldri diamanten eller objektivet treffe prøven.** Diamantspissen er liten, sprø og dyr. Sjekk at ingenting på bordet er høyere enn prøveoverflaten før du dreier revolveren.
 - **Trykk aldri START når revolveren står på et objektiv.** START kun når diamanten har klikket på plass over prøven.
 - **Drei aldri revolveren mens LOADING-lampen lyser.** Vent til lampen er slukket og diamanten har løftet seg.
-- **Hev bordet veldig sakte når du fører diamanten nær.** Se fra siden: spissen skal nesten berøre, men aldri berøre, prøven før START.
+- **Fokuser skarpt med det grønne objektivet, og rør så ikke håndhjulet før inntrykket er målt.** Drei revolveren til diamanten og trykk START: maskinen fører selv diamanten ned til overflaten. **Ikke hev bordet mot diamanten**: det ga altfor lave HV-verdier (testet desember 2026).
 - **Ikke ta på diamanten eller linseglasset** med fingre eller klut.
 - **Ikke vri på lasthjulet** mens en test pågår.
 
@@ -88,13 +88,13 @@ Numrene i tabellene stemmer med de nummererte merkene på bildene.
 
 | Posisjon | Brukes til |
 | --- | --- |
-| Objektiv med oransje ring | Finne et sted og fokusere (bredt synsfelt). Ikke mål med det: avlesningen viser da bare ca. 1/4 av riktig lengde. |
-| Objektiv med grønn ring | Måle inntrykket (større forstørrelse). Den digitale avlesningen er satt opp for dette objektivet. Juster fokus litt etter byttet. |
+| Objektiv med oransje ring | Finne et sted og grovfokusere (bredt synsfelt). Ikke mål med det: avlesningen viser da bare ca. 1/4 av riktig lengde. |
+| Objektiv med grønn ring | Fokusere **veldig skarpt** rett før inntrykket, og måle inntrykket etterpå (større forstørrelse). Den digitale avlesningen er satt opp for dette objektivet. |
 | Diamant | Lage inntrykket. Trykk START kun i denne posisjonen. |
 
 ![Figur 3: de tre revolverposisjonene](images/03-turret.jpg)
 
-*Figur 3. De tre revolverposisjonene: finn og fokuser med oransje, lag inntrykk med diamanten, mål med grønt. Drei revolveren for hånd til den klikker.*
+*Figur 3. De tre revolverposisjonene: finn et sted med oransje, fokuser skarpt med grønt, lag inntrykk med diamanten, og mål med grønt. Drei revolveren for hånd til den klikker.*
 
 **Kontrollpanel (figur 4)**
 
@@ -142,6 +142,7 @@ Lag 3 inntrykk i HMV700-blokken. Er snittet innenfor ±5 % av 700 HV (665–735 
 2. Drei revolveren til **objektivet med oransje ring** til den klikker.
 3. Se gjennom okularet. Hev bordet sakte med **håndhjulet (9)** til overflaten er skarp. Hev sakte: objektivet må aldri treffe blokken.
 4. Bruk **X- og Y-mikrometrene (7, 8)** til å finne et rent sted minst 0,5 mm fra kanten og fra gamle inntrykk.
+5. Drei revolveren til **objektivet med grønn ring** og fokuser **veldig skarpt** på overflaten med håndhjulet. Dette bestemmer høyden for inntrykket. **Fra nå av skal du ikke røre håndhjulet** før inntrykket er målt.
 
 Blokken har allerede mange gamle inntrykk. Finn et rent område mellom dem før du lager inntrykk.
 
@@ -151,29 +152,25 @@ Blokken har allerede mange gamle inntrykk. Finn et rent område mellom dem før 
 
 **C. Lag inntrykket**
 
-1. Drei revolveren til **diamanten** til den klikker.
-2. **Før spissen nær.** Se fra siden i øyehøyde. Hev bordet **veldig sakte** med håndhjulet til spissen **nesten berører** overflaten: spissen og speilbildet i den polerte flaten møtes nesten (figur 7). Den må **ikke** berøre.
-3. Trykk **START**. **LOADING**-lampen lyser. Ikke rør maskinen eller bordet.
-4. Vent til LOADING-lampen slukker (ca. 25 s med 15 s holdetid).
-5. **Senk bordet** noen omdreininger med håndhjulet. Objektivene går lenger ned enn diamantspissen, så de ville truffet prøven hvis du dreide revolveren uten å senke.
-6. Drei revolveren til **objektivet med grønn ring** (måleobjektivet). Hev bordet sakte igjen til inntrykket er skarpt.
+1. Drei revolveren til **diamanten** til den klikker. Ikke rør håndhjulet eller bordet.
+2. Trykk **START**. **LOADING**-lampen lyser. Diamanten går ned av seg selv, holder lasten i holdetiden (15 s, ISO 6507-1) og løftes igjen. Ikke rør maskinen eller bordet.
+3. Vent til LOADING-lampen slukker (ca. 25 s med 15 s holdetid).
+4. Drei revolveren tilbake til **objektivet med grønn ring** **uten å røre noe annet**. Inntrykket er da i fokus.
 
-![Figur 7: diamantspissen nesten borti overflaten](images/07-diamond-almost-touching.jpg)
-
-*Figur 7. Diamanten ført nær før START: spissen og speilbildet møtes nesten, med en bitte liten spalte mellom.*
+**Hvorfor ikke heve bordet mot diamanten?** Tidligere versjoner av denne veiledningen sa at du skulle heve bordet til diamanten nesten berørte overflaten før START. Testet i desember 2026 ga det altfor lave HV-verdier. Maskinen lager et riktig inntrykk når overflaten står i høyden der det grønne objektivet er i fokus, så fokuser med grønt og la håndhjulet være.
 
 **D. Mål inntrykket**
 
-1. Se gjennom okularet. Du ser en mørk firkant (rombe). Juster fokus litt med håndhjulet hvis hjørnene ikke er skarpe. Mål alltid med objektivet med grønn ring.
+1. Se gjennom okularet. Du ser en mørk firkant (rombe) i fokus. Ikke rør håndhjulet. Mål alltid med objektivet med grønn ring.
 2. **Diagonal 1:** Bruk **venstre hjul (2)** til å sette én linje på venstre hjørne. Bruk **høyre hjul (3)** til å flytte den andre linjen til høyre hjørne. Linjene skal så vidt berøre spissene.
 3. Trykk **READ**. Lengden vises under **d1**.
 4. **Diagonal 2:** Drei målehodet på okularet 90° slik at linjene blir vannrette. Ramme inn øvre og nedre hjørne på samme måte.
 5. Trykk **READ** igjen. Lengden vises under **d2**, og hardheten vises under **DATA**.
 6. Skriv d1, d2 og HV i resultattabellen.
 
-![Figur 8: måling av d1 og d2 med det grønne objektivet](images/08-measuring-d1-d2.jpg)
+![Figur 7: måling av d1 og d2 med det grønne objektivet](images/07-measuring-d1-d2.jpg)
 
-*Figur 8. Måling av et inntrykk på HMV700-blokken med det grønne objektivet. Venstre: d1, linjene på venstre og høyre hjørne. Høyre: d2, okularet dreid 90° og linjene på øvre og nedre hjørne. Resultat: d1 = 51,5 µm, d2 = 50,7 µm, 710 HV1.*
+*Figur 7. Måling av et inntrykk på HMV700-blokken med det grønne objektivet. Venstre: d1, linjene på venstre og høyre hjørne. Høyre: d2, okularet dreid 90° og linjene på øvre og nedre hjørne. Resultat: d1 = 51,5 µm, d2 = 50,7 µm, 710 HV1.*
 
 **E. Godkjenn eller forkast**
 
@@ -188,21 +185,21 @@ For en HMV700-blokk ved HV1 skal hver diagonal være ca. **51 µm**. Leser du no
 
 Rutinen er den samme som på blokken: fokuser, lag inntrykk, mål. Lag **minst 3 inntrykk per prøve** og oppgi snittet.
 
-![Figur 9: prøven i V-blokk-holderen under objektivet med oransje ring](images/09-sample-in-v-block.jpg)
+![Figur 8: prøven i V-blokk-holderen under objektivet med oransje ring](images/08-sample-in-v-block.jpg)
 
-*Figur 9. En prøve av Sølvstål 2210 i V-blokk-holderen (6), polert side opp, under objektivet med oransje ring. Slik skal det se ut før du fokuserer.*
+*Figur 8. En prøve av Sølvstål 2210 i V-blokk-holderen (6), polert side opp, under objektivet med oransje ring. Slik skal det se ut før du fokuserer.*
 
 1. Senk bordet og ta ut referanseblokken. Legg den tilbake i esken.
-2. Rengjør prøveoverflaten med etanol og papir. Legg én eller to **støtteklosser** i V-blokk-holderen (6) og prøven oppå, polert side opp og i vater (figur 9).
+2. Rengjør prøveoverflaten med etanol og papir. Legg én eller to **støtteklosser** i V-blokk-holderen (6) og prøven oppå, polert side opp og i vater (figur 8).
 3. Sjekk **HV**-lampen, **1 Kgf** på lastvelgeren og holdetiden. Disse må være de samme som ved blokkontrollen.
 4. Drei revolveren til **objektivet med oransje ring**. Hev bordet sakte til overflaten er skarp.
 5. Velg et sted med **X- og Y-mikrometrene**, minst 0,5 mm fra kanten.
-6. Drei revolveren til **diamanten** (klikk). Hev bordet **veldig sakte** til spissen **nesten berører** overflaten (figur 7).
-7. Trykk **START**. Vent til **LOADING**-lampen slukker.
-8. **Senk bordet** noen omdreininger. Drei til **objektivet med grønn ring** og fokuser.
+6. Drei revolveren til **objektivet med grønn ring** og fokuser **veldig skarpt** med håndhjulet. Fra nå av skal du **ikke røre håndhjulet**.
+7. Drei revolveren til **diamanten** (klikk). Trykk **START**. Vent til **LOADING**-lampen slukker (15 s holdetid).
+8. Drei revolveren tilbake til **objektivet med grønn ring**, uten å røre noe annet.
 9. Mål **d1**, trykk **READ**. Drei målehodet 90°, mål **d2**, trykk **READ**. Les HV-verdien under **DATA**.
 10. Skriv d1, d2 og HV i resultattabellen.
-11. Flytt bordet **én hel omdreining (0,5 mm)** på X-mikrometeret til neste inntrykk. Gjenta trinn 4–10.
+11. Flytt bordet **én hel omdreining (0,5 mm)** på X-mikrometeret til neste inntrykk. Gjenta trinn 6–10: fokuser skarpt med grønt igjen før hvert inntrykk.
 
 **Slik ser et godt inntrykk ut:** en skarp, mørk firkant med rette kanter og spisse hjørner. Er de to diagonalene mer enn 5 % forskjellige, ligger prøven trolig ikke i vater. Legg den på plass igjen og lag et nytt inntrykk.
 
@@ -237,8 +234,9 @@ Oppgi resultatet for eksempel som **450 HV1** (snitt av 3 inntrykk, med standard
 | Får ikke fokus | Bordet står for lavt eller for høyt | Senk bordet helt, hev så sakte mens du ser i okularet |
 | Uskarpe hjørner | Ripete eller ru overflate | Poler prøven på nytt (1 µm eller finere) |
 | d1 og d2 er svært ulike | Prøven ligger ikke i vater | Legg prøven plant i holderen |
-| Ser ikke inntrykket | Diamanten ikke nær nok, revolveren ikke klikket, eller feil sted | Sjekk klikket, søk rundt stedet med X/Y |
+| Ser ikke inntrykket | Revolveren ikke klikket, eller feil sted | Sjekk klikket, søk rundt stedet med X/Y |
 | HV langt unna på blokken | Målt med oransje objektiv, feil last, linjene ikke nullstilt, eller HK valgt | Mål med grønt, sjekk 1 Kgf og HV-lampen, nullstill linjene |
+| HV altfor lav | Bordet ble flyttet mellom fokusering og START, for eksempel hevet mot diamanten | Fokuser skarpt med grønt, drei til diamanten og trykk START uten å røre håndhjulet, drei så tilbake til grønt og mål |
 | d1 viser ikke 0 etter nullstilling | SET 2SEC sluppet for tidlig | Lukk linjene igjen og hold SET 2SEC i hele 2 sekunder |
 
 **Avslutning**
